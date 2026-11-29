@@ -1,0 +1,10 @@
+out/
+cache/
+# forge run in docker with HOME=/work
+.svm/
+.foundry/
+.config/
+.cache/
+__pycache__/
+solver.bin
+riddle.key

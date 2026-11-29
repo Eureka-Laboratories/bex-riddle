@@ -1,0 +1,20 @@
+# solc 0.8.24, cancun, no CBOR metadata: reproducible runtime bytes (the kit sends them).
+# No forge-std: test/Base.sol declares the cheatcodes it uses.
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = []
+evm_version = "cancun"
+solc_version = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+cbor_metadata = false
+gas_limit = "18446744073709551615"
+# 5740 unreachable code: the template's loop, while its findNonce only reverts
+ignored_error_codes = ["license", "code-size", "init-code-size", 5740]
+
+[lint]
+lint_on_build = false
